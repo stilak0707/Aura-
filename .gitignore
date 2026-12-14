@@ -1,0 +1,32 @@
+.env
+*.iml
+.idea/
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+android/local.properties
+android/key.properties
+ios/Flutter/flutter_export_environment.sh
+*.g.dart
+*.freezed.dart
+
+# Environment files
+.env.*
+!.env.example
+
+# Signing credentials
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+key.properties
+
+# Firebase private credentials
+*service-account*.json
+
+# Debug files
+*.log
+.firebase/
